@@ -71,24 +71,23 @@ function MenuPage() {
                   <div
                     key={item.name}
                     className="grid grid-cols-[minmax(0,1fr)_auto] gap-x-3 gap-y-1.5 border-t border-espresso/20 py-3 text-base">
-                    <dt>{item.name}</dt>
-                    <dd className="font-semibold text-rust">{item.price} kr</dd>
-                    <dd className="col-span-2">
-                      {item.allergens.length ? (
+                    <dt className="flex flex-wrap items-center gap-x-2 gap-y-1">
+                      {item.name}
+                      {item.allergens.length > 0 && (
                         <ul
                           aria-label="Angivna allergener"
-                          className="flex flex-wrap gap-1.5">
+                          className="flex flex-wrap gap-1">
                           {item.allergens.map((allergen) => (
                             <li key={allergen}>
-                              <AllergenBadge allergen={allergen} />
+                              <AllergenBadge allergen={allergen} iconOnly />
                             </li>
                           ))}
                         </ul>
-                      ) : (
-                        <span className="text-sm text-brown">
-                          Inga allergener angivna
-                        </span>
                       )}
+                    </dt>
+                    <dd className="font-semibold text-rust">{item.price} kr</dd>
+                    <dd className="col-span-2 text-sm leading-snug text-brown">
+                      {item.description}
                     </dd>
                   </div>
                 ))}

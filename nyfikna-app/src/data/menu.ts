@@ -26,6 +26,7 @@ export type MenuItem = {
   name: string;
   price: number;
   allergens: readonly Allergen[];
+  description: string;
 };
 
 export const favorites = [
@@ -53,37 +54,120 @@ export const favorites = [
     image: 'avokado',
     alt: 'Surdegsmacka med skivad avokado och örter',
   },
-] satisfies (MenuItem & { description: string; image: string; alt: string })[];
+] satisfies (MenuItem & { image: string; alt: string })[];
 
 export const menu: { name: string; items: MenuItem[] }[] = [
   {
     name: 'I koppen',
     items: [
-      { name: 'Bryggkaffe', price: 35, allergens: [] },
-      { name: 'Espresso', price: 32, allergens: [] },
+      {
+        name: 'Bryggkaffe',
+        price: 35,
+        allergens: [],
+        description:
+          'Dagens bönor, bryggda i omgångar under dagen. Påtår ingår.',
+      },
+      {
+        name: 'Espresso',
+        price: 32,
+        allergens: [],
+        description:
+          'Kort och intensiv, med toner av choklad och rostade nötter.',
+      },
       favorites[1],
-      { name: 'Cappuccino', price: 46, allergens: ['milk'] },
-      { name: 'Te', price: 38, allergens: [] },
+      {
+        name: 'Cappuccino',
+        price: 46,
+        allergens: ['milk'],
+        description: 'Espresso med ångad mjölk och ett tjockt lager mjölkskum.',
+      },
+      {
+        name: 'Te',
+        price: 38,
+        allergens: [],
+        description: 'Välj bland svart, grönt och örtte från vår tehylla.',
+      },
+      {
+        name: 'Choklad',
+        price: 42,
+        allergens: ['milk'],
+        description:
+          'Varm choklad på riktig mörk choklad, toppad med vispgrädde.',
+      },
+      {
+        name: 'Cold brew',
+        price: 48,
+        allergens: [],
+        description: 'Kallbryggt i 16 timmar. Mjukt, svalt och lätt sött.',
+      },
     ],
   },
   {
     name: 'Från ugnen',
     items: [
       favorites[0],
-      { name: 'Kanelbulle', price: 42, allergens: ['wheat', 'milk', 'egg'] },
-      { name: 'Smörcroissant', price: 39, allergens: ['wheat', 'milk', 'egg'] },
-      { name: 'Chokladkaka', price: 52, allergens: ['wheat', 'milk', 'egg'] },
+      {
+        name: 'Kanelbulle',
+        price: 42,
+        allergens: ['wheat', 'milk', 'egg'],
+        description:
+          'En klassiker med smör, kanel och pärlsocker, bakad varje morgon.',
+      },
+      {
+        name: 'Smörcroissant',
+        price: 39,
+        allergens: ['wheat', 'milk', 'egg'],
+        description: 'Frasig och flagig, bakad på franskt smör.',
+      },
+      {
+        name: 'Chokladkaka',
+        price: 52,
+        allergens: ['wheat', 'milk', 'egg'],
+        description: 'Kladdig i mitten och serveras med lättvispad grädde.',
+      },
+      {
+        name: 'Basque cheesecake',
+        price: 58,
+        allergens: ['wheat', 'milk', 'egg'],
+        description: 'Krämig och karamelliserad, med en lätt bränd yta.',
+      },
+      {
+        name: 'Citronbiskvi',
+        price: 42,
+        allergens: ['almond', 'milk', 'egg'],
+        description: 'Biskvi med citronkräm och chokladglasyr.',
+      },
     ],
   },
   {
     name: 'Något matigare',
     items: [
       favorites[2],
-      { name: 'Grillad ostmacka', price: 89, allergens: ['wheat', 'milk'] },
+      {
+        name: 'Grillad ostmacka',
+        price: 89,
+        allergens: ['wheat', 'milk'],
+        description: 'Surdegsbröd med lagrad ost, grillat tills osten smälter.',
+      },
       {
         name: 'Yoghurt med granola',
         price: 65,
         allergens: ['oats', 'milk', 'almond'],
+        description: 'Turkisk yoghurt med hemrostad granola, honung och bär.',
+      },
+      {
+        name: 'Sallad med halloumi',
+        price: 95,
+        allergens: ['milk'],
+        description:
+          'Grillad halloumi på grönsallad med rostade grönsaker och örtdressing.',
+      },
+      {
+        name: 'Pizza Tryffel & Prosciutto',
+        price: 125,
+        allergens: ['wheat', 'milk'],
+        description:
+          'Tunn botten med tryffelkräm, mozzarella och lufttorkad skinka.',
       },
     ],
   },

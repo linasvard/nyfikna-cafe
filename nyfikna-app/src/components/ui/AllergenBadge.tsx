@@ -1,10 +1,20 @@
 import { allergens, type Allergen } from '../../data/menu';
 
-function AllergenBadge({ allergen }: { allergen: Allergen }) {
+function AllergenBadge({
+  allergen,
+  iconOnly = false,
+}: {
+  allergen: Allergen;
+  iconOnly?: boolean;
+}) {
   const { label, path } = allergens[allergen];
 
   return (
-    <span className="inline-flex items-center gap-1.5 rounded-full bg-honey px-2.5 py-1 text-sm leading-tight text-espresso">
+    <span
+      title={iconOnly ? label : undefined}
+      className={`inline-flex items-center rounded-full bg-honey text-sm leading-tight text-espresso ${
+        iconOnly ? 'p-1.5' : 'gap-1.5 px-2.5 py-1'
+      }`}>
       <svg
         width="16"
         height="16"
@@ -18,7 +28,7 @@ function AllergenBadge({ allergen }: { allergen: Allergen }) {
         aria-hidden="true">
         <path d={path} />
       </svg>
-      {label}
+      {iconOnly ? <span className="sr-only">{label}</span> : label}
     </span>
   );
 }
