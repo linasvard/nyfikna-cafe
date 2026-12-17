@@ -22,7 +22,11 @@ export const allergens = {
 } as const;
 
 export type Allergen = keyof typeof allergens;
-type MenuItem = { name: string; price: number; allergens: readonly Allergen[] };
+export type MenuItem = {
+  name: string;
+  price: number;
+  allergens: readonly Allergen[];
+};
 
 export const favorites = [
   {
