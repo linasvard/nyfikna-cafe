@@ -3,7 +3,7 @@ function Stamp() {
     <svg
       viewBox="0 0 128 128"
       aria-hidden="true"
-      className="pointer-events-none absolute -right-2 -bottom-4 w-[92px] rotate-12 rounded-full bg-peach text-espresso shadow-sm sm:-right-4 sm:-bottom-5 sm:w-[126px]">
+      className="pointer-events-none absolute -right-2 -bottom-4 w-23 rotate-12 rounded-full bg-peach text-espresso shadow-sm sm:-right-4 sm:-bottom-5 sm:w-31.5">
       <defs>
         <path id="stamp-top" d="M 25,64 A 39,39 0 0,1 103,64" />
         <path id="stamp-bottom" d="M 21,66 A 43,43 0 0,0 107,66" />

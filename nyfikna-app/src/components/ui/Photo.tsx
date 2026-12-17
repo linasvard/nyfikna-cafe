@@ -26,7 +26,7 @@ function Photo({
         </div>
       ) : (
         <img
-          src={`${import.meta.env.BASE_URL}images/${image}.webp`}
+          src={`${import.meta.env.BASE_URL}images/${image}.jpg`}
           alt={alt}
           className="absolute inset-0 h-full w-full object-cover"
           loading={eager ? 'eager' : 'lazy'}
