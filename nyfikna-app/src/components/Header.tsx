@@ -1,17 +1,11 @@
 import { frame } from '../styles';
 import Icon from './ui/Icon';
+import { menuPath, navigation } from '../data/site';
 
-const navigation = [
-  { label: 'Meny', href: '/meny' },
-  { label: 'Vår historia', href: '#var-historia' },
-  { label: 'Besök oss', href: '#besok' },
-];
-const menuPath = navigation[0].href;
+type HeaderProps = { isMenuPage: boolean };
 
-const isMenuPage = window.location.pathname.replace(/\/$/, '') === menuPath;
-const homePrefix = isMenuPage ? '/' : '';
-
-const Header = () => {
+const Header = ({ isMenuPage }: HeaderProps) => {
+  const homePrefix = isMenuPage ? '/' : '';
   return (
     <header className="border-b border-espresso/20 bg-cream">
       <div

@@ -1,9 +1,9 @@
 import { frame } from '../styles';
 import Icon from './ui/Icon';
 
-const isMenuPage = window.location.pathname.replace(/\/$/, '') === '/meny';
+type FooterProps = { isMenuPage: boolean };
 
-const Footer = () => {
+const Footer = ({ isMenuPage }: FooterProps) => {
   return (
     <footer className="bg-espresso text-cream">
       <div

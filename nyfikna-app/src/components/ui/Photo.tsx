@@ -1,7 +1,7 @@
 import Icon from './Icon';
 import { useState } from 'react';
 
-export function Photo({
+function Photo({
   image,
   alt,
   className,
@@ -37,3 +37,5 @@ export function Photo({
     </div>
   );
 }
+
+export default Photo;
