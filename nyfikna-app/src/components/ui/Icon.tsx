@@ -1,6 +1,6 @@
 type SymbolName = 'spark' | 'arrow' | 'cup' | 'pin' | 'clock' | 'mail';
 
-export function Icon({ name, size = 20 }: { name: SymbolName; size?: number }) {
+function Icon({ name, size = 20 }: { name: SymbolName; size?: number }) {
   const paths: Record<SymbolName, React.ReactNode> = {
     spark: (
       <path d="M12 1.5v21M1.5 12h21M4.6 4.6l14.8 14.8M19.4 4.6 4.6 19.4" />
@@ -47,3 +47,5 @@ export function Icon({ name, size = 20 }: { name: SymbolName; size?: number }) {
     </svg>
   );
 }
+
+export default Icon;
