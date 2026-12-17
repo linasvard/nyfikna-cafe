@@ -32,9 +32,9 @@ const Visit = () => {
               <Icon name="pin" /> Hitta hit
             </h3>
             <address className="mt-3 text-base not-italic">
-              Skånegatan 78
+              Viktoriagatan 7
               <br />
-              116 37 Stockholm
+              411 25 Göteborg
             </address>
             <a
               className="inline-flex min-h-11 items-center gap-2 text-sm font-bold underline underline-offset-4"

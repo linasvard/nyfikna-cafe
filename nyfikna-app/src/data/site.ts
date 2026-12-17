@@ -4,6 +4,5 @@ export const navigation = [
   { label: 'Besök oss', href: '#besok' },
 ];
 
-export const mapLink =
-  'https://www.google.com/maps/search/?api=1&query=Sk%C3%A5negatan%2078%2C%20Stockholm';
+export const mapLink = 'https://maps.app.goo.gl/Mmhr6uaQfsQsdKMp8';
 export const menuPath = navigation[0].href;
