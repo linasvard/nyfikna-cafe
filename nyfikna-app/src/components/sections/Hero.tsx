@@ -32,7 +32,7 @@ const Hero = () => {
           <div className="relative">
             <Photo
               image="hero"
-              alt="Nybryggd flat white och kardemummabulle på ett solbelyst träbord"
+              alt="Coldbrew och croissant på ett solbelyst träbord"
               eager
               className="aspect-[1.34] rounded-[18px] bg-[#d4a66e]"
             />

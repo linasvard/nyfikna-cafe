@@ -1,18 +1,23 @@
+import { useEffect } from 'react';
 import { frame, heading, eyebrow } from '../../styles';
 import Icon from '../ui/Icon';
 import Photo from '../ui/Photo';
 
-import Checkerboard from '../ui/Checkerboard';
 import { menuPath, mapLink } from '../../data/site';
 import { favorites } from '../../data/menu';
 import Hero from '../sections/Hero';
 
 function HomePage() {
+  // Webbläsaren letar efter ankaret innan React har ritat ut sidan,
+  // så länkar som /#besok från menysidan måste skrollas till härifrån.
+  useEffect(() => {
+    const id = window.location.hash.slice(1);
+    if (id) document.getElementById(id)?.scrollIntoView({ behavior: 'instant' });
+  }, []);
+
   return (
     <main id="innehall" className="flex-1">
       <Hero />
-
-      <Checkerboard />
 
       <section
         id="meny"

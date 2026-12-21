@@ -7,11 +7,11 @@ type HeaderProps = { isMenuPage: boolean };
 const Header = ({ isMenuPage }: HeaderProps) => {
   const homePrefix = isMenuPage ? '/' : '';
   return (
-    <header className="border-b border-espresso/20 bg-cream">
+    <header className="sticky top-0 z-10 border-b border-espresso/20 bg-cream">
       <div
         className={`${frame} flex min-h-[76px] flex-wrap items-center justify-between gap-x-5 py-2 sm:grid sm:grid-cols-[1fr_auto_1fr]`}>
         <a
-          href={isMenuPage ? '/' : '#'}
+          href="/"
           aria-label="Nyfikna – startsida"
           className="inline-flex min-h-11 w-fit items-center gap-1.5 font-display text-[34px] leading-none font-bold tracking-[-0.065em]">
           Nyfikna

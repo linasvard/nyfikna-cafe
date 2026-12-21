@@ -12,7 +12,7 @@ function App() {
       {/* behåll länken "Hoppa till innehållet" här */}
       <Header isMenuPage={isMenuPage} />
       {isMenuPage ? <MenuPage /> : <HomePage />}
-      <Footer isMenuPage={isMenuPage} />
+      <Footer />
     </div>
   );
 }
