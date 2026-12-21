@@ -10,3 +10,12 @@ test('gästen kan navigera till menyn från startsidan', async ({ page }) => {
 
   await expect(rad).toContainText(/42 kr/);
 });
+
+test('gästen kan navigera till startsidan från menyn', async ({ page }) => {
+  await page.goto('/meny');
+  await page.getByRole('link', { name: 'Tillbaka till startsidan' }).click();
+  await expect(page).toHaveURL('/#meny');
+  await expect(
+    page.getByRole('heading', { name: 'Några favoriter' }),
+  ).toBeInViewport();
+});
