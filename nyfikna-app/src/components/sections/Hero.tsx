@@ -14,7 +14,7 @@ const Hero = () => {
           <div>
             <p
               className={`${eyebrow} mb-5 flex items-center gap-2.5 text-rust`}>
-              <Icon name="spark" size={16} /> Ditt kvarterscafé på Söder
+              <Icon name="spark" size={16} /> Ditt kvarterscafé i Vasastan
             </p>
             <h1
               id="hero-title"
