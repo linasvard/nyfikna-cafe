@@ -33,7 +33,7 @@ const NewsletterForm = () => {
         <h2
           id="newsletter-title"
           className="font-display text-3xl font-semibold tracking-[-0.03em]">
-          Nyfiken på mer?
+          Vill du ha det senaste?
         </h2>
         <p className="mt-2 text-base">
           Få nybakade nyheter från caféet i vårt nyhetsbrev.
@@ -59,9 +59,7 @@ const NewsletterForm = () => {
             }}
             aria-invalid={hasError}
             aria-describedby={
-              hasError
-                ? 'newsletter-error newsletter-note'
-                : 'newsletter-note'
+              hasError ? 'newsletter-error newsletter-note' : 'newsletter-note'
             }
             className="min-h-12 w-full min-w-0 rounded-full border border-espresso bg-paper px-5 text-base sm:flex-1"
           />
