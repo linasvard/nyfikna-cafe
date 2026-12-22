@@ -7,7 +7,7 @@
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
-![Skärmbild av Nyfikna Cafés webbplats](nyfikna-app/public/screenshots/screenshot-readme.jpeg)
+![Skärmbild av Nyfikna Cafés webbplats](nyfikna-app/public/screenshots/screenshot-readme.jpg)
 
 En webbplats för det påhittade caféet Nyfikna. Här kan gästen se menyn med
 priser och allergener, läsa om caféet, hitta öppettider och adress samt testa
