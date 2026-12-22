@@ -1,13 +1,31 @@
+import { useEffect, useState } from 'react';
 import { frame } from '../styles';
 import Icon from './ui/Icon';
 import { menuPath, navigation } from '../data/site';
+
+const scrollThreshold = 10;
+const hasScrolled = () => window.scrollY > scrollThreshold;
 
 type HeaderProps = { isMenuPage: boolean };
 
 const Header = ({ isMenuPage }: HeaderProps) => {
   const homePrefix = isMenuPage ? '/' : '';
+  const [isScrolled, setIsScrolled] = useState(hasScrolled);
+
+  useEffect(() => {
+    const handleScroll = () => setIsScrolled(hasScrolled());
+
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
+
   return (
-    <header className="sticky top-0 z-10 border-b border-espresso/20 bg-cream">
+    <header
+      className={`sticky top-0 z-10 border-b transition-colors duration-300 ${
+        isScrolled
+          ? 'border-cream/20 bg-espresso text-cream'
+          : 'border-espresso/20 bg-cream text-espresso'
+      }`}>
       <div
         className={`${frame} flex min-h-[76px] flex-wrap items-center justify-between gap-x-5 py-2 sm:grid sm:grid-cols-[1fr_auto_1fr]`}>
         <a
@@ -15,7 +33,8 @@ const Header = ({ isMenuPage }: HeaderProps) => {
           aria-label="Nyfikna – startsida"
           className="inline-flex min-h-11 w-fit items-center gap-1.5 font-display text-[34px] leading-none font-bold tracking-[-0.065em]">
           Nyfikna
-          <span className="-mt-4 ml-0.5 text-rust">
+          <span
+            className={`-mt-4 ml-0.5 transition-colors duration-300 ${isScrolled ? 'text-peach' : 'text-rust'}`}>
             <Icon name="spark" size={15} />
           </span>
         </a>
@@ -36,7 +55,7 @@ const Header = ({ isMenuPage }: HeaderProps) => {
         </nav>
         <a
           href={`${homePrefix}#besok`}
-          className="inline-flex min-h-11 items-center gap-2 rounded-full border border-espresso px-4 py-1.5 text-sm font-semibold transition-colors hover:bg-honey sm:justify-self-end">
+          className="inline-flex min-h-11 items-center gap-2 rounded-full border border-current px-4 py-1.5 text-sm font-semibold transition-colors hover:bg-honey hover:text-espresso sm:justify-self-end">
           <Icon name="pin" size={16} /> Hitta hit
         </a>
       </div>
