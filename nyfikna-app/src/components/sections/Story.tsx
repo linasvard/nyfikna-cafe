@@ -24,8 +24,8 @@ const Story = () => {
           </h2>
           <p className="mt-5 max-w-[41ch] text-base leading-relaxed">
             Nyfikna började med en enkel idé: att skapa ett ställe där en snabb
-            kaffe lätt får bli en lång fika. Ett andra vardagsrum, mitt på
-            Söder.
+            kaffe lätt får bli en lång fika. Ett andra vardagsrum, mitt i
+            Vasastan.
           </p>
           <p className="mt-3 max-w-[41ch] text-base leading-relaxed">
             Här snurrar vi bullar för hand, brygger kaffe med omsorg och låter
