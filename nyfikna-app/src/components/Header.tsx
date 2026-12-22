@@ -27,7 +27,7 @@ const Header = ({ isMenuPage }: HeaderProps) => {
           : 'border-espresso/20 bg-cream text-espresso'
       }`}>
       <div
-        className={`${frame} flex min-h-[76px] flex-wrap items-center justify-between gap-x-5 py-2 sm:grid sm:grid-cols-[1fr_auto_1fr]`}>
+        className={`${frame} flex min-h-19 flex-wrap items-center justify-between gap-x-5 py-2 sm:grid sm:grid-cols-[1fr_auto_1fr]`}>
         <a
           href="/"
           aria-label="Nyfikna – startsida"
@@ -40,7 +40,7 @@ const Header = ({ isMenuPage }: HeaderProps) => {
         </a>
         <nav
           aria-label="Huvudmeny"
-          className="order-last flex w-full items-center justify-between gap-x-3 sm:order-none sm:w-auto sm:gap-x-7">
+          className="order-last flex w-full items-center justify-between gap-x-3 sm:order-0 sm:w-auto sm:gap-x-7">
           {navigation.map(({ label, href }) => (
             <a
               key={href}

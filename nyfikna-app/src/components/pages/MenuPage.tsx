@@ -38,7 +38,7 @@ function MenuPage() {
       <div className={`${frame} py-10 sm:py-14`}>
         <section
           aria-labelledby="allergen-title"
-          className="mb-6 rounded-[16px] border border-espresso/20 bg-sage p-5 lg:p-6">
+          className="mb-6 rounded-2xl border border-espresso/20 bg-sage p-5 lg:p-6">
           <h2
             id="allergen-title"
             className="font-display text-2xl leading-tight font-semibold tracking-[-0.035em]">
@@ -62,7 +62,7 @@ function MenuPage() {
           {menu.map((group) => (
             <section
               key={group.name}
-              className="rounded-[16px] border border-espresso/20 bg-paper p-5 lg:p-6">
+              className="rounded-2xl border border-espresso/20 bg-paper p-5 lg:p-6">
               <h2 className="mb-4 font-display text-3xl leading-tight font-semibold tracking-[-0.035em]">
                 {group.name}
               </h2>
