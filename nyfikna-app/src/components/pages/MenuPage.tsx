@@ -27,7 +27,7 @@ function MenuPage() {
             <Icon name="spark" size={16} /> Fika hos Nyfikna
           </p>
           <h1 id="full-menu-title" className={heading}>
-            Hela menyn
+            Hela <em className="font-medium text-rust">menyn</em>
           </h1>
           <p className="mt-4 text-base text-brown sm:text-lg">
             Nybryggt kaffe, bullar från ugnen och något matigare.
