@@ -1,9 +1,15 @@
 import { frame } from '../styles';
+import NewsletterForm from './NewsletterForm';
 import Icon from './ui/Icon';
 
 const Footer = () => {
   return (
     <footer className="bg-espresso text-cream">
+      <div className="bg-honey text-espresso">
+        <div className={frame}>
+          <NewsletterForm />
+        </div>
+      </div>
       <div
         className={`${frame} flex flex-wrap items-center justify-between gap-4 py-6`}>
         <a
