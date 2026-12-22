@@ -9,6 +9,8 @@
 
 ![Skärmbild av Nyfikna Cafés webbplats](nyfikna-app/public/screenshots/screenshot-readme.jpg)
 
+[**🔗 Demo**](https://nyfikna-cafe.vercel.app/)
+
 En webbplats för det påhittade caféet Nyfikna. Här kan gästen se menyn med
 priser och allergener, läsa om caféet, hitta öppettider och adress samt testa
 att anmäla sig till ett nyhetsbrev (demo, inget sparas).
