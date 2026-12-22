@@ -23,7 +23,7 @@ const Header = ({ isMenuPage }: HeaderProps) => {
     <header
       className={`sticky top-0 z-10 border-b transition-colors duration-300 ${
         isScrolled
-          ? 'border-cream/20 bg-espresso text-cream'
+          ? 'border-espresso/20 bg-espresso text-cream'
           : 'border-espresso/20 bg-cream text-espresso'
       }`}>
       <div
