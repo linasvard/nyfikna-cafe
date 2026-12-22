@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
-import { eyebrow, frame } from '../../styles';
+import { eyebrow, frame, heading } from '../../styles';
 import Icon from '../ui/Icon';
+import Checkerboard from '../ui/Checkerboard';
 
 function NotFoundPage() {
   useEffect(() => {
@@ -8,15 +9,17 @@ function NotFoundPage() {
   }, []);
 
   return (
-    <main id="innehall" className="flex-1">
-      <section className="bg-cream py-12 text-center sm:py-16">
+    <main id="innehall" className="flex flex-1 flex-col">
+      <section
+        className="flex flex-1 items-center bg-cream py-12 text-center sm:py-16"
+        aria-labelledby="full-not-found-title">
         <div className={frame}>
           <p
             className={`${eyebrow} mb-4 flex items-center justify-center gap-2.5 text-rust`}>
             <Icon name="spark" size={16} /> Åh nej! Något gick snett.
           </p>
-          <h1 className="font-display text-3xl font-semibold tracking-[-0.03em]">
-            404 - Sidan finns inte
+          <h1 id="full-not-found-title" className={heading}>
+            <em className="font-medium text-rust">404</em> - Sidan finns inte
           </h1>
           <p className="text-base mt-3 text-brown">
             Vi hittar tyvärr inte sidan du letar efter. Kanske har den flyttats
@@ -29,6 +32,7 @@ function NotFoundPage() {
           </a>
         </div>
       </section>
+      <Checkerboard />
     </main>
   );
 }

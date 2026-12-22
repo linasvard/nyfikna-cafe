@@ -6,10 +6,10 @@ import { menuPath, navigation } from '../data/site';
 const scrollThreshold = 10;
 const hasScrolled = () => window.scrollY > scrollThreshold;
 
-type HeaderProps = { isMenuPage: boolean };
+type HeaderProps = { isMenuPage: boolean; isHomePage: boolean };
 
-const Header = ({ isMenuPage }: HeaderProps) => {
-  const homePrefix = isMenuPage ? '/' : '';
+const Header = ({ isMenuPage, isHomePage }: HeaderProps) => {
+  const homePrefix = isHomePage ? '' : '/';
   const [isScrolled, setIsScrolled] = useState(hasScrolled);
 
   useEffect(() => {
